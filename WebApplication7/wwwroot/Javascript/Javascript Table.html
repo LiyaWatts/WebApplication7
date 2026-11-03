@@ -1,0 +1,39 @@
+﻿<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="utf-8" />
+    <title></title>
+    <script type="text/javascript">
+        window.alert("ברוכים הבאים לקורס JAVASCRIPT");
+
+        window.status = "ברוכים הבאים";
+
+        var name, lastName, age, adress;
+        name = prompt("Enter name");
+        lastName = prompt("Enter last name");
+        age = prompt("Enter age");
+        adress = prompt("Enter adress");
+    </script>
+</head>
+<body>
+
+    <table border="1" style="border-collapse: collapse; width: 60%; margin: 20px auto; text-align: center;">
+        <tr>
+            <th>שם פרטי</th>
+            <th>שם משפחה</th>
+            <th>גיל</th>
+            <th>כתובת</th>
+        </tr>
+        <tr>
+            <script type="text/javascript">
+                
+                document.write("<td style='background-color: deepskyblue;'>" + name + "</td>");
+                document.write("<td style='background-color: gold;'>" + lastName + "</td>");
+                document.write("<td style='background-color: green; color: white;'>" + age + "</td>");
+                document.write("<td style='background-color: red; color: white;'>" + adress + "</td>");
+            </script>
+        </tr>
+    </table>
+
+</body>
+</html>
